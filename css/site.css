@@ -155,6 +155,18 @@ section{padding:36px 0}
 .hero-float img{width:100%;height:100%;object-fit:cover}
 .version-note{color:var(--muted);font-size:.92rem;margin:12px 0 0}
 
+/* Hero video (right side) */
+.hero-video{
+  width:100%;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);
+  box-shadow:0 24px 50px #0008, 0 0 0 1px #ffffff0d;
+  background:#05070e;
+}
+.hero-video video{
+  display:block;width:100%;height:auto;aspect-ratio:16/9;
+  object-fit:cover;border-radius:inherit;background:#05070e;
+}
+
 /* Feature grid */
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .feature{
